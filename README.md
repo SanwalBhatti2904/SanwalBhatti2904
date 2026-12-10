@@ -1,7 +1,7 @@
 <!-- PROFILE HEADER -->
-<h1 align="center">👋 Hi there, I'm Sanwal Bhatti!</h1>
-
-<h3 align="center">💻 Computer Science Student | Aspiring Developer | Tech Enthusiast</h3>
+<p align="center">
+  <img src="./banner.svg" alt="Sanwal Bhatti banner" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Exploring+Web+Development;Building+Useful+Software;Learning+Go+and+Rust;Interested+in+Networking+and+Cybersecurity" alt="Typing SVG" />
