@@ -44,26 +44,41 @@
 
 <p align="center">
   <a href="https://github.com/SanwalBhatti2904/netscope">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SanwalBhatti2904&repo=netscope&theme=tokyonight&hide_border=true" alt="NetScope repository card" />
+    <img src="https://img.shields.io/badge/PROJECT-NetScope-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="NetScope project" />
   </a>
 </p>
 
+<h3 align="center">
+  <a href="https://github.com/SanwalBhatti2904/netscope">🔍 NetScope</a>
+</h3>
+
 <p align="center">
-  <b>NetScope</b><br />
   Lightweight, local-first network intelligence and website analysis dashboard.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-FastAPI-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python FastAPI" />
+  <img src="https://img.shields.io/badge/Database-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Charts-Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/SanwalBhatti2904/netscope">
+    <img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore NetScope repository" />
+  </a>
 </p>
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SanwalBhatti2904&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanwalBhatti2904&layout=compact&theme=tokyonight&hide_border=true" alt="Top programming languages" />
-</p>
+## 📊 GitHub Contribution Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=SanwalBhatti2904&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <i>Building, learning, and contributing one commit at a time.</i>
 </p>
 
 ---
