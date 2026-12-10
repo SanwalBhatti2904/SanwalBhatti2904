@@ -83,10 +83,31 @@
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 Developer Highlights
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SanwalBhatti2904&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" alt="GitHub trophies" />
+  <img
+    src="https://scribesvg.vercel.app/api/render?lines=Building+ideas+into+real+projects;Exploring+the+world+of+technology;Learning+today+to+build+tomorrow;Curiosity+drives+innovation&layout=card&font=Fira+Code&size=23&gradient=38BDF8,8B5CF6,EC4899&background=transparent&center=true&speed=65&deleteSpeed=35&pause=1800&textGlow=5&width=850&height=190&attribution=false"
+    width="100%"
+    alt="Animated Developer Highlights"
+  />
+</p>
+
+<p align="center">
+  💻 Building practical software &nbsp; • &nbsp;
+  🌐 Exploring web technologies
+</p>
+
+<p align="center">
+  🔐 Learning networking and cybersecurity
+</p>
+
+<p align="center">
+  🐧 Exploring Linux and open-source software
+</p>
+
+<p align="center">
+  <i>Think creatively. Build consistently. Keep exploring.</i>
 </p>
 
 ---
