@@ -131,8 +131,4 @@
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0369a1,100:38bdf8&height=120&section=footer" width="100%" alt="Decorative blue footer" />
-</p>
-
 <h3 align="center">✨ Stay Curious • Keep Building • Never Stop Learning ✨</h3>
